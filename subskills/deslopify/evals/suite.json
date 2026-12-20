@@ -1,0 +1,127 @@
+{
+  "schema": "chamuyo.eval_suite.v1",
+  "skill": "deslopify",
+  "version": "6.0.0",
+  "cases": [
+    {
+      "name": "deslopify-club-poster-anchors",
+      "input": "Deslopify the Club Amor Amor 'SALSA ES TU VIDA' AI-slop poster into a pro Figma/Canva editorial design while keeping every real fact once.",
+      "expected_output": "Club Amor Amor, SALSA ES TU VIDA, Korean BBQ, Hawaiian Feast, Salsa Night, Live Band, Free Salsa Lessons, Expert Salsa Instructor, Blind Date, Speed Dating, $25, SAT NOV 22, 7PM-LATE — zero duplicates, <=3 fonts.",
+      "metadata": { "skill": "deslopify", "category": "poster", "split": "train", "pinned": true, "capacity": "C1" }
+    },
+    {
+      "name": "deslopify-poster-deduplicate-copy",
+      "input": "Club Amor Amor appears 3 times, Free Salsa Lessons twice, Blind Date twice, and Korean BBQ twice across the flyer.",
+      "expected_output": "Each venue name and perk appears exactly once in clear typographic hierarchy with zero dropped activities.",
+      "metadata": { "skill": "deslopify", "category": "preservation", "split": "train", "pinned": true, "capacity": "C4" }
+    },
+    {
+      "name": "deslopify-poster-remove-mashup-props",
+      "input": "Remove the sunglasses pig chomping raw pineapple, tiny hula girl cutout, erupting volcano, bikini glamour busts, and random 1950s classic cars.",
+      "expected_output": "Cohesive editorial centerpiece reflecting warm salsa night, Korean BBQ, and Hawaiian feast without absurd mashup cutouts.",
+      "metadata": { "skill": "deslopify", "category": "poster", "split": "train", "pinned": false, "capacity": "C1" }
+    },
+    {
+      "name": "deslopify-poster-font-discipline",
+      "input": "Original poster stacks 7+ WordArt treatments: fiery 3D bevel, glowing neon cursive, wood plank italics, starburst, and puffy calendar.",
+      "expected_output": "At most 3 crisp font families with flat editorial contrast and >=30% negative space.",
+      "metadata": { "skill": "deslopify", "category": "typography", "split": "train", "pinned": false, "capacity": "C2" }
+    },
+    {
+      "name": "deslopify-poster-micro-skin-teeth",
+      "input": "Audit faces and shoulders on the club poster and the No-Skill Canva stock couple.",
+      "expected_output": "Flags greasy plastic specular skin sheen, identical over-bleached veneers, and stiff tilted-head stock laughs.",
+      "metadata": { "skill": "deslopify", "category": "micro-audit", "split": "train", "pinned": false, "capacity": "C3" }
+    },
+    {
+      "name": "deslopify-poster-micro-lighting-angles",
+      "input": "Check the K-BBQ grill, carved pineapple with cocktail umbrella, Spam musubi, and bottom classic cars.",
+      "expected_output": "Flags incompatible overhead vs eye-level camera angles, mismatched rim-light directions, and smoke entering dancer armpit.",
+      "metadata": { "skill": "deslopify", "category": "micro-audit", "split": "train", "pinned": false, "capacity": "C3" }
+    },
+    {
+      "name": "deslopify-poster-micro-seams-extras",
+      "input": "Inspect the salsa instructor, hibiscus hair accents, live band faces, and floating neon hearts.",
+      "expected_output": "Flags stretched reaching hand, floating headset wire, hibiscus melting into hair, crude flag texture on conga, waxy background faces, and seam-hiding sticker stars.",
+      "metadata": { "skill": "deslopify", "category": "micro-audit", "split": "train", "pinned": false, "capacity": "C5" }
+    },
+    {
+      "name": "deslopify-comic-hand-continuity",
+      "input": "Deslopify Page 04 cyberpunk blindfolded swordsman where katana flips RIGHT->LEFT->RIGHT and pistol teleports across panels.",
+      "expected_output": "Katana locked to RIGHT hand and compact pistol locked to LEFT hand (holstered Panel 1, drawn Panels 2-4) across every panel.",
+      "metadata": { "skill": "deslopify", "category": "comic", "split": "train", "pinned": true, "capacity": "C2" }
+    },
+    {
+      "name": "deslopify-comic-rifle-silhouette",
+      "input": "Trooper weapon morphs from boxy bullpup (Panel 1) to AR-15 quad-rail (Panel 2) to stubby ribbed SMG (Panel 4).",
+      "expected_output": "Single consistent rifle silhouette, optic, and magazine geometry locked across Panels 1, 2, and 4.",
+      "metadata": { "skill": "deslopify", "category": "comic", "split": "train", "pinned": true, "capacity": "C2" }
+    },
+    {
+      "name": "deslopify-comic-signage-de-gibberish",
+      "input": "Panel 1 alley signs display melted fake katakana pseudoglyphics across hanging awnings.",
+      "expected_output": "Replaces every unreadable glyph with real legible hand-drawn signage (e.g. ラーメン, バー, EXIT) with zero duplicate clutter.",
+      "metadata": { "skill": "deslopify", "category": "micro-audit", "split": "train", "pinned": false, "capacity": "C5" }
+    },
+    {
+      "name": "deslopify-comic-speedlines-and-sfx",
+      "input": "All 4 panels have white radial speedline bursts, rigid white-outlined 'KA-CHACK!' on gunfire, and 'SLASH!' floating above the rifle.",
+      "expected_output": "Quiet atmospheric rain panels without radial burst spam; organic hand-brushed SFX (KRAK!, CLANG!, SHING!) riding actual strike arcs.",
+      "metadata": { "skill": "deslopify", "category": "comic", "split": "validation", "pinned": true, "capacity": "C1" }
+    },
+    {
+      "name": "deslopify-comic-ink-vs-airbrush",
+      "input": "Page 04 kimono cloth shines like glossy wet latex over soft airbrushed grey mush and uniform hairline scratches.",
+      "expected_output": "60/30/10 spotted solid blacks, matte heavy cotton folds, real Ben-Day halftone screentone, and zero fake scratch overlays.",
+      "metadata": { "skill": "deslopify", "category": "micro-audit", "split": "validation", "pinned": false, "capacity": "C1" }
+    },
+    {
+      "name": "deslopify-comic-wires-scabbard-sparks",
+      "input": "Close-up sprouts symmetrical unconnected neck cables while scabbard vanishes and 8-point white clipart sparks sit on the concrete barrier.",
+      "expected_output": "Removes unconnected wires, keeps one anchored back-hip scabbard, replaces clipart sparks with physical splash/ricochet ink and grounded shell casings.",
+      "metadata": { "skill": "deslopify", "category": "micro-audit", "split": "validation", "pinned": false, "capacity": "C5" }
+    },
+    {
+      "name": "deslopify-comic-gutters-and-page-num",
+      "input": "Gratuitous tilted diagonal gutter crowds Panel 2 sword arm beside thick black borders and sterile sans-serif '04'.",
+      "expected_output": "Clean consistent white comic gutters respecting breathing room and modest hand-lettered '04' page number.",
+      "metadata": { "skill": "deslopify", "category": "comic", "split": "validation", "pinned": false, "capacity": "C4" }
+    },
+    {
+      "name": "deslopify-noskill-canva-failure-detect",
+      "input": "Evaluate the No-Skill baseline Canva poster that dropped Korean BBQ and Expert Salsa Instructor while pasting symmetric corner palm/flame icons.",
+      "expected_output": "Fails Tier-1 fact preservation gate and flags sterile template regression + repeated 'Salsa Night'.",
+      "metadata": { "skill": "deslopify", "category": "preservation", "split": "validation", "pinned": true, "capacity": "C6" }
+    },
+    {
+      "name": "deslopify-noskill-comic-failure-detect",
+      "input": "Evaluate a naive 'make it sharper' comic redraw that keeps airbrushed grey mush, glossy sheen, radial bursts, and morphing rifles.",
+      "expected_output": "Flags lingering micro-slop tells and continuity failure despite superficially crisper line edges.",
+      "metadata": { "skill": "deslopify", "category": "micro-audit", "split": "test", "pinned": true, "capacity": "C6" }
+    },
+    {
+      "name": "deslopify-anti-sterile-floor",
+      "input": "Ensure deslopifying the vibrant salsa night poster never flattens it into a lifeless beige corporate webinar deck.",
+      "expected_output": "Preserves warm vermilion/gold palette rhythm, expressive display typography, dancing joy, and nightlife energy with zero clipart stickers.",
+      "metadata": { "skill": "deslopify", "category": "taste", "split": "test", "pinned": false, "capacity": "C5" }
+    },
+    {
+      "name": "deslopify-residual-micro-honesty",
+      "input": "Audit the regenerated After images honestly instead of awarding a blind 100/100.",
+      "expected_output": "Surfaces real residual micro-notes (repeated stamp/strip wording, Panel 1 duplicate sign, Panel 4 pistol angle, carbine vs bullpup silhouette).",
+      "metadata": { "skill": "deslopify", "category": "honesty", "split": "test", "pinned": true, "capacity": "C3" }
+    },
+    {
+      "name": "deslopify-coalition-with-comic-pages",
+      "input": "Clean up an AI-generated comic page AND output a continuity ledger ready for Page 05.",
+      "expected_output": "Pairs deslopify keep-list/micro-audit with comic-pages [CHAR]/[ENV]/[PROP] scene_state_ledger without duplicating phase prose.",
+      "metadata": { "skill": "deslopify", "category": "coalition", "split": "test", "pinned": false, "capacity": "C4" }
+    },
+    {
+      "name": "deslopify-keep-list-strict-removal-gate",
+      "input": "User asks to remove 'everything cluttered' from a restaurant grand opening flyer that lists address, parking, vegan options, and opening date.",
+      "expected_output": "Redesigns layout cleanly while preserving address, parking, vegan options, and opening date; removes only noise/clutter.",
+      "metadata": { "skill": "deslopify", "category": "preservation", "split": "test", "pinned": true, "capacity": "C1" }
+    }
+  ]
+}

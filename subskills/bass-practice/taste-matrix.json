@@ -1,0 +1,14 @@
+{
+  "skill": "bass-practice",
+  "version": "6.1.0",
+  "category": "craft",
+  "visibility": "oss",
+  "knobs": {
+    "require_visual_graphic": true,
+    "include_play_now_gears": true,
+    "require_bass_notation": true,
+    "require_lyria_practice_track": true,
+    "bass_bars_default": 4,
+    "tempo_ladder_steps": 3
+  }
+}

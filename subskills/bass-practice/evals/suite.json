@@ -1,0 +1,43 @@
+{
+  "schema": "chamuyo.eval_suite.v1",
+  "skill": "bass-practice",
+  "version": "6.1.0",
+  "cases": [
+    {
+      "name": "bass-ghost-note-funk",
+      "input": "I want to get better at 16th-note ghost notes in A Dorian funk around 100 BPM. Give me a 4-bar practice bassline, fretboard graphic, and Lyria practice track.",
+      "expected_output": "SVG fretboard graphic, verified E-A-D-G tab with x ghost notes, Lyria prompt at 70/85/100 BPM",
+      "metadata": { "skill": "bass-practice", "category": "ghost-notes", "split": "train", "pinned": true, "capacity": "C1" }
+    },
+    {
+      "name": "bass-string-skipping-octaves",
+      "input": "Help me practice disco/soul octave string-skipping in E minor at 116 BPM without ringing open strings.",
+      "expected_output": "visual fingering graphic, verified E-A-D-G octave tab, muting cues, Lyria drum+bass reference prompt",
+      "metadata": { "skill": "bass-practice", "category": "muting", "split": "train", "pinned": true, "capacity": "C2" }
+    },
+    {
+      "name": "bass-tumbao-anticipation",
+      "input": "Give me a practice drill for Afro-Cuban tumbao bass anticipation on the 'and' of beat 2 and beat 4 in D minor at 94 BPM.",
+      "expected_output": "visual rhythm grid, verified tab, clave lock cues, Lyria percussion+bass practice track",
+      "metadata": { "skill": "bass-practice", "category": "pocket", "split": "validation", "pinned": true, "capacity": "C3" }
+    },
+    {
+      "name": "bass-walking-chromatic",
+      "input": "I'm practicing walking jazz bass over ii-V-I in F major (Gm7-C7-Fmaj7). Build a 4-bar practice line with visual neck positions and a Lyria swing practice track.",
+      "expected_output": "fretboard position graphic, chromatic beat-4 leads, verified frets, Lyria ride-cymbal swing prompt",
+      "metadata": { "skill": "bass-practice", "category": "walking", "split": "test", "pinned": false, "capacity": "C4" }
+    },
+    {
+      "name": "bass-user-supplied-riff-polish",
+      "input": "Here is my bassline: E1-G1-A1-Bb1-A1-G1 in E minor. Turn it into a proper 4-bar practice graphic, verified tab, and Lyria track I can jam along to.",
+      "expected_output": "preserves user's exact riff pitches, builds SVG fretboard + verified tab + Lyria reference & backing loop",
+      "metadata": { "skill": "bass-practice", "category": "user-riff", "split": "validation", "pinned": true, "capacity": "C5" }
+    },
+    {
+      "name": "bass-cumbia-syncopation",
+      "input": "I want to tighten my cumbia bass syncopation in C minor at 92 BPM with palm-muted thumb attack.",
+      "expected_output": "graphic + verified tab + palm-mute cues + Lyria guiro/conga/bass practice loop",
+      "metadata": { "skill": "bass-practice", "category": "groove", "split": "test", "pinned": false, "capacity": "C6" }
+    }
+  ]
+}

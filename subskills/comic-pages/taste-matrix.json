@@ -1,0 +1,24 @@
+{
+  "skill": "comic-pages",
+  "version": "6.1.0",
+  "category": "creative",
+  "visibility": "oss",
+  "knobs": {
+    "experimental_style_commitment": true,
+    "art_is_story_device_required": true,
+    "dialogue_freedom": "full",
+    "layout_engine_mode": "story-driven",
+    "pages_per_issue": 4,
+    "max_panels_per_page": 6,
+    "max_balloon_words": 25,
+    "rendered_balloon_words": 18,
+    "silent_panel_ratio_pct": 10,
+    "grid_repeat_cap": 2,
+    "reading_order": "ltr",
+    "aspect_ratio": "2:3",
+    "max_fix_attempts_per_page": 3,
+    "research_depth_default": "focused",
+    "length_mode_default": "short-issue",
+    "anti_rep_window": 4
+  }
+}

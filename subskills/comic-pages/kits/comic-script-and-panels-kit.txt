@@ -1,0 +1,4 @@
+Architect and render a 4-page comic (2:3 LTR) where ART IS THE STORY:
+1) Reject generic comic ink/watercolor defaults — pick a thrilling visual tradition (#51-#172) + experimental page architecture (#173-#180) that physically enacts the plot's emotional turn.
+2) Break predictable sitcom arcs: open in media res, let gutters/medium shifts/silent panels carry a real twist, and keep every experimental page effortlessly readable via clear eye-paths.
+3) Lock compact [CHAR]/[ENV]/[PROP] anchors, tight balloons (<=8w rendered), and a zero-duplicate scene_state_ledger. Zero preamble or bloated negative-keyword checklists.

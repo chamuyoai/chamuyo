@@ -1,0 +1,43 @@
+{
+  "schema": "chamuyo.eval_suite.v1",
+  "skill": "short-story-craft",
+  "version": "6.1.0",
+  "cases": [
+    {
+      "name": "ssc-chekhov-iceberg",
+      "input": "Write a literary short story about two estranged siblings emptying their late aunt's hardware store with 40 minutes left before the bank locks the doors at 5 PM.",
+      "expected_output": "Biased free-indirect voice, two-sided radical empathy, concrete hardware details, unsentimental live Chekhovian ending with zero moral summary",
+      "metadata": { "skill": "short-story-craft", "category": "chekhov-iceberg", "split": "train", "pinned": true, "capacity": "C1" }
+    },
+    {
+      "name": "ssc-borges-uncanny",
+      "input": "Write a short story about a municipal cartographer who discovers a city street that only appears on odd-numbered Tuesdays in the tax rolls.",
+      "expected_output": "100% diegetic archival/epistolary form, airtight calendar and aging math, deadpan uncanny rigor with hidden emotional stakes",
+      "metadata": { "skill": "short-story-craft", "category": "borges-uncanny", "split": "train", "pinned": true, "capacity": "C1" }
+    },
+    {
+      "name": "ssc-saunders-satire",
+      "input": "Write a darkly funny short story in the voice of a wellness-obsessed corporate 'Chief Empathy Officer' trying to fire the lone boiler technician keeping an old mill building running.",
+      "expected_output": "Vernacular first-person voice, contrasting synthetic upstairs vs industrial basement worlds, premise inversion, zero cardboard villains",
+      "metadata": { "skill": "short-story-craft", "category": "saunders-satire-voice", "split": "validation", "pinned": true, "capacity": "C2" }
+    },
+    {
+      "name": "ssc-munro-compression",
+      "input": "Write a short story spanning twenty years in three pages about a ferry ticket-taker and a passenger who always buys two crossings and rides alone.",
+      "expected_output": "Munro temporal compression across decades, tactile world anchors, earned emotional shift without explanatory final paragraph",
+      "metadata": { "skill": "short-story-craft", "category": "munro-time-artifact", "split": "validation", "pinned": false, "capacity": "C2" }
+    },
+    {
+      "name": "ssc-kishotenketsu-chorus",
+      "input": "Write a short story about a small coastal town whose only ferry boat is being replaced by a concrete bridge opening tomorrow morning.",
+      "expected_output": "Collective 'we' chorus or implicated second-person voice, Kishotenketsu 4-beat unforced turn, zero cartoon villains or O. Henry twist",
+      "metadata": { "skill": "short-story-craft", "category": "kishotenketsu-chorus", "split": "test", "pinned": true, "capacity": "C3" }
+    },
+    {
+      "name": "ssc-artifact-heist",
+      "input": "Write a short story told through official lost-and-found auction descriptions that gradually reveal a heist inside the transit authority.",
+      "expected_output": "Cold institutional artifact form hiding hot human stakes, zero AI prose cliches, zero leaked internal phase headings",
+      "metadata": { "skill": "short-story-craft", "category": "munro-time-artifact", "split": "test", "pinned": false, "capacity": "C5" }
+    }
+  ]
+}

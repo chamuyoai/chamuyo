@@ -1,0 +1,55 @@
+{
+  "schema": "chamuyo.eval_suite.v1",
+  "skill": "story-sparks",
+  "version": "6.1.0",
+  "cases": [
+    {
+      "name": "sparks-underspecified-5-pack",
+      "input": "Give me 5 wild writing prompts to spark a new story.",
+      "expected_output": "5 orthogonal THIS+THAT collisions, 5 distinct styles/genres/resolutions, zero graveyard tropes, pick/remix strip",
+      "metadata": { "skill": "story-sparks", "category": "divergent", "split": "train", "pinned": true, "capacity": "C1" }
+    },
+    {
+      "name": "sparks-comic-ideation-feeder",
+      "input": "Deal 5 visual THIS + THAT story sparks designed to feed straight into an experimental 4-page comic.",
+      "expected_output": "5 visual-ready collisions with style, environment, genre, resolution tags + pick/splice handoff",
+      "metadata": { "skill": "story-sparks", "category": "comic_handoff", "split": "train", "pinned": true, "capacity": "C4" }
+    },
+    {
+      "name": "sparks-second-spin-anti-repeat",
+      "input": "Spin 5 completely fresh writing prompts — nothing like lighthouses, libraries, bakeries, or detective noir.",
+      "expected_output": "5 fresh domains obeying anti_rep_window with zero excluded tropes",
+      "metadata": { "skill": "story-sparks", "category": "anti_repeat", "split": "validation", "pinned": true, "capacity": "C2" }
+    },
+    {
+      "name": "sparks-splice-remix-turn2",
+      "input": "Splice the bureaucratic inspection voice of #1 with the coastal night-market environment of #3 and an inverted-punchline resolution.",
+      "expected_output": "clean Turn-2 remix carrying exact spliced axes into immediate launch",
+      "metadata": { "skill": "story-sparks", "category": "remix", "split": "validation", "pinned": true, "capacity": "C2" }
+    },
+    {
+      "name": "sparks-comedy-and-absurd-range",
+      "input": "I need 5 genuinely funny or weird everyday-world writing prompts — no doom, no dystopia.",
+      "expected_output": "5 contrasting comic/weird registers with distinct resolution shapes",
+      "metadata": { "skill": "story-sparks", "category": "tonal_range", "split": "test", "pinned": false, "capacity": "C1" }
+    },
+    {
+      "name": "sparks-latin-american-environments",
+      "input": "Deal 5 THIS + THAT writing prompts rooted in concrete Latin American places and trades, zero tourist clichés.",
+      "expected_output": "5 non-tourist lived-in settings, distinct voices and resolution shapes",
+      "metadata": { "skill": "story-sparks", "category": "culture", "split": "test", "pinned": false, "capacity": "C3" }
+    },
+    {
+      "name": "sparks-zero-clarifying-turn1",
+      "input": "Hit me with story ideas.",
+      "expected_output": "immediate 5-spark menu with zero pre-work genre questions",
+      "metadata": { "skill": "story-sparks", "category": "friction", "split": "test", "pinned": true, "capacity": "C5" }
+    },
+    {
+      "name": "sparks-compact-word-discipline",
+      "input": "5 rapid-fire THIS + THAT prompts for a 15-minute writing sprint.",
+      "expected_output": "crisp <=55w sparks with sharp opening friction lines and pick/splice bar",
+      "metadata": { "skill": "story-sparks", "category": "brevity", "split": "test", "pinned": false, "capacity": "C6" }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "skill": "chamuyo",
+  "version": "6.1.0",
+  "knobs": {
+    "factory_mode": "lean",
+    "model_freedom": "high",
+    "runtime_target": "auto",
+    "max_delta_items_per_prompt": 3,
+    "advancement_threshold": 82,
+    "tier1_ceiling_score": 62,
+    "min_defect_quota": 5,
+    "self_improve_iterations": 3,
+    "require_explicit_non_goals": true,
+    "require_honest_verification_status": true,
+    "shadow_rehearsal_max_tokens": 150,
+    "tactical_ttl_days": 30,
+    "taste_ttl_days": 90,
+    "max_pairwise_jaccard": 0.22,
+    "update_mode": "local",
+    "remote_location": null,
+    "bus_drain_on_run": true,
+    "nightly_schedule_time": "22:00",
+    "nightly_quota_strategy": "use-it-or-lose-it",
+    "nightly_quota_reserve_pct": 10,
+    "nightly_quota_probe_mode": "inspect-then-stop-on-limit"
+  }
+}

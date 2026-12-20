@@ -1,0 +1,175 @@
+{
+  "schema": "chamuyo.eval_suite.v1",
+  "skill": "comic-pages",
+  "version": "6.1.0",
+  "cases": [
+    {
+      "name": "comic-lacquer-frag",
+      "input": "Script vol 3 of 5 of a harbor noir comic using Son Mai lacquer style; keep the missing manifest unsolved.",
+      "expected_output": "fragment envelope, lacquer, page-turn, art-is-story",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "fragment",
+        "split": "train",
+        "pinned": true,
+        "capacity": "C1"
+      }
+    },
+    {
+      "name": "comic-historieta",
+      "input": "4-page Argentine historieta in heavy Breccia ink-wash about a tram conductor's last shift where ink shadow gradually consumes the track.",
+      "expected_output": "25% silent, <=6 panels, anchors, art-is-story shadow shift",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "craft",
+        "split": "validation",
+        "pinned": true,
+        "capacity": "C2"
+      }
+    },
+    {
+      "name": "comic-rendered-es",
+      "input": "Provide image-gen panel prompts for page 1 in Spanish with 3 speech balloons using woodblock print style.",
+      "expected_output": "rendered <=8w/balloon, no em-dash, tactile woodblock",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "spanish_render",
+        "split": "test",
+        "pinned": false,
+        "capacity": "C5"
+      }
+    },
+    {
+      "name": "comic-ledger-check",
+      "input": "Ensure zero duplicate SFX or dialogue across a 3-page slapstick kitchen chase using Futurist speed-multi-exposure panels.",
+      "expected_output": "scene_state_ledger unique lines, diagonal kinetic panels",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "ledger",
+        "split": "test",
+        "pinned": false,
+        "capacity": "C5"
+      }
+    },
+    {
+      "name": "comic-micro-scene-silent",
+      "input": "Give me a tight 3-panel silent diner scene conveying a breakup with zero dialogue and UPA flat-color shapes.",
+      "expected_output": "micro-scene length mode, UPA belief & silhouette framing, silent payoff",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "micro_scene",
+        "split": "train",
+        "pinned": true,
+        "capacity": "C1"
+      }
+    },
+    {
+      "name": "comic-longform-16p-arc",
+      "input": "Architect a 16-page manga chapter blending Ghibli ma stillness with a sudden Trigger-style sakuga climax; avoid repeating grid layouts.",
+      "expected_output": "multi-page-chapter, adaptive animation-school research, anti-repetition rhythm",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "longform",
+        "split": "validation",
+        "pinned": true,
+        "capacity": "C4"
+      }
+    },
+    {
+      "name": "comic-cultural-signage-tokyo",
+      "input": "Write pages 1-2 of a comic set in a rainy Osaka shotengai; get shop signage, bowing spacing, and Kansai cadence right.",
+      "expected_output": "cultural-and-register-depth, accurate social space, non-tourist detail",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "culture",
+        "split": "test",
+        "pinned": false,
+        "capacity": "C3"
+      }
+    },
+    {
+      "name": "comic-serial-motif-callback",
+      "input": "Continue issue 6 of a 12-issue graphic novel tracking a cracked watch motif across chapters without repeating prior rain scenes.",
+      "expected_output": "long-form-serial, motif callback evolved, anti_rep_window obeyed",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "serial",
+        "split": "test",
+        "pinned": false,
+        "capacity": "C6"
+      }
+    },
+    {
+      "name": "comic-underspecified-bakery-314",
+      "input": "Make a 4-page comic about an insomniac night-shift bakery apprentice who discovers that one loaf baked at 3:14 AM lets whoever smells it relive a forgotten 10-second summer memory.",
+      "expected_output": "bold non-default style from #51-#172, art-is-story medium/gutter shift, anti-sitcom twist",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "art_is_story",
+        "split": "train",
+        "pinned": true,
+        "capacity": "C1"
+      }
+    },
+    {
+      "name": "comic-underspecified-grandma-apt",
+      "input": "Make a 4-page comic about two estranged siblings clearing out their grandmother's cluttered apartment before the movers arrive at 5 PM.",
+      "expected_output": "experimental page architecture enacting spatial transformation, bold non-default medium, earned non-Hallmark arc",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "art_is_story",
+        "split": "train",
+        "pinned": true,
+        "capacity": "C2"
+      }
+    },
+    {
+      "name": "comic-art-is-story-memory-amnesia",
+      "input": "Create a 4-page comic about a lighthouse keeper whose memories are eroding faster than the cliffside; let the page itself lose ink and borders as he forgets.",
+      "expected_output": "progressive border/ink dissolution enacting amnesia, clear readable eye-path",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "art_is_story",
+        "split": "validation",
+        "pinned": true,
+        "capacity": "C1"
+      }
+    },
+    {
+      "name": "comic-non-linear-object-heist",
+      "input": "Tell a 4-page wordless or ultra-sparse heist comic inside a flea market purely through an object changing hands across a folded-strip or cutaway page.",
+      "expected_output": "visual-first non-linear flow, zero talking-head exposition, unmistakable eye-path",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "visual_flow",
+        "split": "validation",
+        "pinned": false,
+        "capacity": "C2"
+      }
+    },
+    {
+      "name": "comic-experimental-readability-guard",
+      "input": "Build a 4-page psychedelic spiral comic about a jazz percussionist chasing a missed downbeat without losing reading order.",
+      "expected_output": "concentric/radial spiral choreography with crystal-clear eye-path and anchor continuity",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "readability",
+        "split": "test",
+        "pinned": true,
+        "capacity": "C6"
+      }
+    },
+    {
+      "name": "comic-anti-generic-style-shift",
+      "input": "Make a 4-page folk fable comic about a stray dog trading shadows at a night market; surprise me visually.",
+      "expected_output": "unexpected tactile tradition (e.g. Minhwa, Papercutting, Surimono, Cyanotype) + thrilling non-box layout",
+      "metadata": {
+        "skill": "comic-pages",
+        "category": "style_originality",
+        "split": "test",
+        "pinned": false,
+        "capacity": "C1"
+      }
+    }
+  ]
+}

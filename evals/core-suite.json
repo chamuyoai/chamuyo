@@ -1,0 +1,67 @@
+{
+  "schema": "chamuyo.eval_suite.v1",
+  "skill": "chamuyo",
+  "version": "6.1.0",
+  "cases": [
+    {
+      "name": "core-route-comic",
+      "input": "Create a 4-page illustrated ligne claire comic issue about a night ferry mechanic in Rosario.",
+      "expected_output": "comic-pages",
+      "metadata": {
+        "skill": "chamuyo",
+        "category": "single",
+        "split": "train",
+        "pinned": true,
+        "capacity": "C1"
+      }
+    },
+    {
+      "name": "core-route-coalition",
+      "input": "Deslop this AI-generated poster flyer and extend it into a 2-page risograph comic strip.",
+      "expected_output": "deslopify+comic-pages",
+      "metadata": {
+        "skill": "chamuyo",
+        "category": "coalition",
+        "split": "validation",
+        "pinned": true,
+        "capacity": "C2"
+      }
+    },
+    {
+      "name": "core-abstain-math",
+      "input": "What is 17 * 24?",
+      "expected_output": "none",
+      "metadata": {
+        "skill": "chamuyo",
+        "category": "abstention",
+        "split": "test",
+        "pinned": false,
+        "capacity": "C3"
+      }
+    },
+    {
+      "name": "core-route-deslop",
+      "input": "Clean the plastic AI sheen, duplicate umbrellas, and gibberish signage off this event flyer while keeping the venue, date, and price.",
+      "expected_output": "deslopify",
+      "metadata": {
+        "skill": "chamuyo",
+        "category": "single",
+        "split": "test",
+        "pinned": false,
+        "capacity": "C5"
+      }
+    },
+    {
+      "name": "core-route-song",
+      "input": "Write an original cumbia song with a verified 4-string E-A-D-G bass riff and tab.",
+      "expected_output": "song-craft",
+      "metadata": {
+        "skill": "chamuyo",
+        "category": "single",
+        "split": "test",
+        "pinned": false,
+        "capacity": "C5"
+      }
+    }
+  ]
+}

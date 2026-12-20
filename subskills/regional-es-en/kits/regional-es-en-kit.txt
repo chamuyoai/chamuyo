@@ -1,0 +1,3 @@
+Translate the following Spanish or English term/phrase without assuming a 1-to-1 match.
+Show a clean side-by-side table across Argentina/Rioplatense, Central America, Mexico, Colombia/Andes, and Spain — especially calling out regional names for vegetables, plants, produce, and everyday objects, plus false friends and one natural spoken sentence per key region.
+Keep chat replies terse and direct with zero clarifying questions.

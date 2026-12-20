@@ -1,0 +1,16 @@
+{
+  "skill": "short-story-craft",
+  "version": "6.1.0",
+  "category": "creative",
+  "visibility": "non-oss",
+  "knobs": {
+    "perspective_mode": "dynamic",
+    "structural_engine_mode": "dynamic",
+    "target_words": 1100,
+    "anti_rep_window": 5,
+    "require_bouncer_cut": true,
+    "allow_risky_formal_bet": true,
+    "ban_moral_summary_ending": true,
+    "require_tactile_world": true
+  }
+}

@@ -1,0 +1,5 @@
+Build a human bass practice session for the bassline or technique below:
+1. Visual inline SVG fretboard + 16th-note groove graphic with fingerings (1-2-3-4) and kick-lock markers.
+2. Mathematically verified 4-string E-A-D-G tab (E1=28, A1=33, D2=38, G2=43) with exact pitch names, intervals, and articulation.
+3. Ready-to-run Lyria practice-track prompt (Reference Bass+Drums + Drums-Only Play-Along, zero vocals) across a 3-step tempo ladder (70% / 85% / 100% BPM).
+4. Two crisp left/right-hand technique cues. No clarifying questions, no AI song lyrics.

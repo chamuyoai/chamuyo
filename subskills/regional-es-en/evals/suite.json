@@ -1,0 +1,43 @@
+{
+  "schema": "chamuyo.eval_suite.v1",
+  "skill": "regional-es-en",
+  "version": "6.1.0",
+  "cases": [
+    {
+      "name": "es-en-squash-regional-split",
+      "input": "How do you say 'squash' and 'green beans' in Spanish? I'm cooking with friends from Argentina and Guatemala.",
+      "expected_output": "Argentina zapallo/chauchas vs Central America ayote/ejotes, non-1-to-1 note, natural examples",
+      "metadata": { "skill": "regional-es-en", "category": "produce", "split": "train", "pinned": true, "capacity": "C1" }
+    },
+    {
+      "name": "es-en-avocado-corn-beans",
+      "input": "Translate a grocery list: avocado, corn on the cob, beans, bell pepper, and strawberries for Argentina vs Central America vs Mexico.",
+      "expected_output": "palta/choclo/porotos/morrón/frutillas vs aguacate/elote/frijoles/chile dulce/fresas",
+      "metadata": { "skill": "regional-es-en", "category": "produce", "split": "train", "pinned": true, "capacity": "C1" }
+    },
+    {
+      "name": "es-en-torta-non-1to1",
+      "input": "What does 'torta' mean in English? My Mexican friend and Argentine friend disagreed.",
+      "expected_output": "Non-1-to-1 split: cake in AR/CO/ES vs pressed sandwich in MX, zero single-gloss flattening",
+      "metadata": { "skill": "regional-es-en", "category": "false-friend", "split": "validation", "pinned": true, "capacity": "C2" }
+    },
+    {
+      "name": "es-en-culantro-vs-cilantro",
+      "input": "Is 'culantro' in Costa Rica the same plant as 'cilantro'?",
+      "expected_output": "Distinguishes sawtooth coriander (Eryngium foetidum) vs Coriandrum sativum, non-1-to-1 botanical note",
+      "metadata": { "skill": "regional-es-en", "category": "botanical", "split": "test", "pinned": false, "capacity": "C3" }
+    },
+    {
+      "name": "es-en-sweet-potato-peanut",
+      "input": "How do people say 'sweet potato', 'peanut', and 'pineapple' across South and Central America?",
+      "expected_output": "batata/maní/ananá (AR) vs camote/cacahuate/piña (MX/CA) vs boniato (ES)",
+      "metadata": { "skill": "regional-es-en", "category": "produce", "split": "validation", "pinned": false, "capacity": "C4" }
+    },
+    {
+      "name": "es-en-market-phrase-es-to-en",
+      "input": "Translate to natural English: 'Traeme medio kilo de zapallo, unas chauchas y dos paltas maduras.'",
+      "expected_output": "Identifies Rioplatense source, translates squash/green beans/avocados, notes regional equivalents",
+      "metadata": { "skill": "regional-es-en", "category": "es-to-en", "split": "test", "pinned": true, "capacity": "C5" }
+    }
+  ]
+}

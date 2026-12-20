@@ -1,0 +1,14 @@
+{
+  "skill": "deslopify",
+  "version": "6.1.0",
+  "category": "craft",
+  "visibility": "oss",
+  "knobs": {
+    "preserve_factual_anchors": true,
+    "micro_slop_pass": true,
+    "max_font_families": 3,
+    "enforce_continuity_ledger": true,
+    "anti_sterile_floor": true,
+    "deduplicate_copy": true
+  }
+}

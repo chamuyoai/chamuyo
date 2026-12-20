@@ -1,0 +1,12 @@
+{
+  "skill": "regional-es-en",
+  "version": "6.1.0",
+  "category": "craft",
+  "visibility": "oss",
+  "knobs": {
+    "min_regions_per_term": 4,
+    "show_non_1to1_map": true,
+    "include_produce_variants": true,
+    "flag_false_friends": true
+  }
+}

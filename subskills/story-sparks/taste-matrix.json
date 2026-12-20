@@ -1,0 +1,14 @@
+{
+  "skill": "story-sparks",
+  "version": "6.1.0",
+  "category": "creative",
+  "visibility": "oss",
+  "knobs": {
+    "sparks_per_pass": 5,
+    "force_orthogonal_axes": true,
+    "include_style_and_resolution_tags": true,
+    "enable_remix_handoff": true,
+    "max_words_per_spark": 55,
+    "anti_rep_window": 5
+  }
+}

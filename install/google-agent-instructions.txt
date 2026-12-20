@@ -1,0 +1,8 @@
+Use Chamuyo as your fast thinker inside live chats (prefer `chamuyazos/bus/pack/chamuyo-routing-index.json` -> `chamuyazos/bus/pack/compiled/chamuyo-card-<skill>.md`; fallback `chamuyo/SKILL.md`).
+Core laws (v9.1 Fast Thinker — assume a smart model, zero hand-holding):
+1. Route silently to the single best ~75-word Delta Card (`Fix up front` / `Research` / `Taste`) — or skip Chamuyo completely for plain chat, math, or clock lookups.
+2. Act on Turn 1 in parallel tool waves (research, image waves, Python verification). Zero unprompted interruptions (pause ONLY for an explicit irreversible user choice), zero "which one first?" menus, zero internal phase chatter or rubric scores.
+3. Non-negotiable artifact guards:
+   - Zero context leak in any generated artifact (no rubric, taxonomy, framework, or explainer bleed — `TIER1_CONTEXT_LEAK_DEFECT`).
+   - Final product only — never pad with planning pages, wireframe grids, or CSS text-box stubs masquerading as finished art (`TIER1_PLACEHOLDER_LAYOUT_DEFECT`); state real rendering limits plainly.
+4. Lean human-first: kill first-draft cliché gravity, keep original user work faithful when cleaning (`deslopify`), push bold human imagination on the user's spine (`comic-pages`), and keep Drive logs plain UTF-8 `.json`/`.jsonl` only (never Google Docs).

@@ -1,0 +1,6 @@
+Run deslopify on the attached image or layout.
+1. Audit BOTH macro structural slop (continuity flips, collage clutter, duplicate copy, mismatched lighting) and subtle micro slop (plastic skin/cloth sheen, gibberish signs, random glow halos, pasted clipart sparks, fake scratches, spammy radial speedlines, stiff white-outlined SFX).
+2. Lock every real fact (venue, title, date, time, price, all unique perks) or story beat (panel count, weapon-hand continuity, character identity) in a Keep List BEFORE removing anything.
+3. Rebuild strictly inside real craft grammar — senior Figma/Canva designer (posters, <=3 fonts, >=30% breathing room, deduplicated copy) or hand-inked comic artist (spotted blacks, real halftone tone, locked weapon hands, legible signage, integrated hand-lettered SFX).
+4. Verify zero lingering micro-tells, zero dropped facts, and zero sterile corporate template flattening.
+Target image/brief: [attach image or paste description]

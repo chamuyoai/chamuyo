@@ -1,0 +1,23 @@
+# Short-Story Dynamic Lens & Engine Starter Kit
+
+Pick or let the craft engine choose one **Perspective Lens** + one **Structural Engine** + one **Ending Geometry** so no two stories ever share the same default voice:
+
+## 1. Perspective Lenses
+- **Biased Free-Indirect Third**: Close inside one flawed, stubborn, or resentful point of view; let their blindspots show through action.
+- **Vernacular Unreliable First**: Immediate spoken idiom where the narrator's rationalizations reveal their real vulnerability.
+- **Documentary / Epistolary Artifact**: Municipal memos, field logs, probate inventories, or clipped HR forms (stay 100% diegetic — never break container).
+- **Collective "We" Chorus**: A town, crew, or neighborhood speaking with shared blindspots and quiet grief.
+- **Implicated Second-Person ("You")**: Puts the reader directly inside a moral or physical pressure chamber.
+
+## 2. Structural Engines
+- **Chekhov / Carver Iceberg**: Ordinary physical friction carrying unspoken emotional history.
+- **Alice Munro Temporal Compression**: Jump across seasons or years so a small scene acquires novel-scale resonance.
+- **Borges / Cortázar Uncanny Rigor**: Treat one impossible rule with airtight arithmetic and deadpan bureaucratic realism.
+- **George Saunders Escalation Loop**: Rising absurdity braided with radical empathy for every character in the room.
+- **Kishōtenketsu 4-Beat Pivot**: Introduction, development, unexpected re-contextualization, quiet synthesis — no cartoon villain required.
+
+## 3. Ending Geometries (Vary Across Stories)
+- **Chekhovian Open Ache** (unresolved, human, unsentimental)
+- **Diegetic Artifact Detonation** (a dry clipped form or date reframes everything silently)
+- **Premise Inversion** (the antagonist wanted something completely different from what the narrator feared)
+- **Kishōtenketsu Resonance** (a quiet sensory return transforms the opening image)

@@ -1,0 +1,8 @@
+{
+  "chamuyo_version": "6.0.0",
+  "audited_at": "2026-12-18",
+  "allowed_extensions": [".md", ".json", ".txt", ".jsonl", ".py"],
+  "banned_formats": ["application/vnd.google-apps.document", ".docx", ".doc", ".md.docx"],
+  "legacy_defect_files": 0,
+  "status": "clean"
+}
